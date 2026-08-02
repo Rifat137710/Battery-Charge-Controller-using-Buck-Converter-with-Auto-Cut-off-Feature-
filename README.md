@@ -4,7 +4,6 @@
 **Institution:** Department of EEE, Bangladesh University of Engineering and Technology (BUET)
 **Section:** C1 | **Group:** 01
 **Full report:** [`EEE316_Project_Report_Group_01.pdf`](EEE316_Project_Report_Group_01.pdf)
-**Demo videos:** [Buck converter duty-cycle sweep](https://youtu.be/zVfVKqOWoK8) · [Full charger demonstration](https://youtu.be/7cjuLewZ8k8)
 
 ---
 
